@@ -69,3 +69,8 @@ footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--muted)}
 .about-photo img{display:block;width:100%;height:100%;min-height:420px;object-fit:cover;object-position:center 25%}
 @media(max-width:900px){.photo-grid,.photo-grid.cols-3{grid-template-columns:1fr 1fr}.hero-photo img{height:460px}}
 @media(max-width:560px){.photo-grid,.photo-grid.cols-3{grid-template-columns:1fr}.photo-card img{height:360px}}
+
+.feature-card{display:grid;grid-template-columns:1fr 1.2fr;overflow:hidden;padding:0}
+.feature-card img{width:100%;height:100%;min-height:300px;object-fit:cover;display:block}
+.feature-card .feature-body{padding:32px}
+@media(max-width:900px){.feature-card{grid-template-columns:1fr}.feature-card img{min-height:260px}}
